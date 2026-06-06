@@ -7,14 +7,14 @@ description: "Rust device (MIT) and kernel device driver (GPLv2) for virtio-medi
 third_party {
   license_type: RESTRICTED
   last_upgrade_date {
-    year: 2024
-    month: 11
-    day: 26
+    year: 2026
+    month: 5
+    day: 21
   }
   identifier {
     type: "Git"
     value: "https://github.com/chromeos/virtio-media"
-    version: "598283b5ebe4854dd33b22a0987db0947af8e537"
+    version: "ebcef1a5037a1dc5869af8aa82ed75a2e7739f0f"
     primary_source: true
   }
 }
